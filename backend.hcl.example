@@ -1,0 +1,5 @@
+# Copy to backend.hcl and edit values accordingly.
+bucket       = "YOUR_UNIQUE_TF_STATE_BUCKET"
+key          = "terraform-jenkins/global.tfstate"
+region       = "ap-south-1"
+use_lockfile = true   # Native S3 state locking
