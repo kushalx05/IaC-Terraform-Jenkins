@@ -1,5 +1,4 @@
-# Terraform Jenkins — Interview‑Ready Repo (2025)
-
+# Terraform Jenkins 
 A clean, reproducible **Terraform** project that stands up **Jenkins on AWS EC2**, with:
 - **S3 remote state** (+ native S3 locking), versioning, and encryption
 - VPC, public subnets, IGW, routes
